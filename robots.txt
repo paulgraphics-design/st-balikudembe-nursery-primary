@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://paulgraphics-design.github.io/st-balikudembe-nursery-primary/sitemap.xml

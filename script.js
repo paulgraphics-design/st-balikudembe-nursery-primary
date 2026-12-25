@@ -7,6 +7,14 @@ window.addEventListener("scroll", () => {
   header.classList.toggle("scrolled", window.scrollY > 20);
 });
 
+const backToTop = document.querySelector("#backToTop");
+window.addEventListener("scroll", () => {
+  backToTop.classList.toggle("visible", window.scrollY > 600);
+});
+backToTop.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+
 navToggle.addEventListener("click", () => {
   const isOpen = nav.classList.toggle("open");
   navToggle.classList.toggle("open", isOpen);
@@ -48,7 +56,7 @@ document.querySelectorAll(".reveal").forEach((element) => observer.observe(eleme
 document.querySelector("#enquiryForm").addEventListener("submit", (event) => {
   event.preventDefault();
   const status = document.querySelector("#formStatus");
-  status.textContent = "Thank you! Your enquiry has been received.";
+  status.textContent = "Demo complete — no personal information was sent or stored.";
   event.currentTarget.reset();
 });
 
